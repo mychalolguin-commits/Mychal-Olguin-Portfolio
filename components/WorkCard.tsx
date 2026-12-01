@@ -17,11 +17,12 @@ export function WorkCardMetric({ item }: { item: WorkPresentation }) {
     </div>;
   }
 
-  if (item.kind === 'social') {
+  const leadMetric = project?.metrics[0];
+  if (item.kind === 'social' && leadMetric) {
     return <div className="work-card-metric">
       <span>392chulo · Instagram Reels</span>
-      <div><strong>1.23M</strong><span>estimated accounts reached</span></div>
-      <span>Instagram insights · Jan 2023–Oct 1, 2026</span>
+      <div><strong>{leadMetric.value}</strong><span>{leadMetric.label.toLowerCase()}</span></div>
+      <span>Across 11 analyzed Reels</span>
     </div>;
   }
 

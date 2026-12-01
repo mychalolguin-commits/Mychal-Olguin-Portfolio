@@ -588,7 +588,7 @@ const WorkDetail: React.FC = () => {
                 {timeframe && <span className="editorial-note">{timeframe}</span>}
               </div>
 
-              <dl className="case-metrics">
+              <dl className={headlineMetrics.length === 3 ? 'case-metrics case-metrics--three' : 'case-metrics'}>
                 {headlineMetrics.map((metric) => (
                   <div
                     key={metric.label}

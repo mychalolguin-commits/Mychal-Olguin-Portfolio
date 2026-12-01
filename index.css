@@ -246,6 +246,10 @@ body:has(.project-preview[open]) { overflow: hidden; }
 .case-next h2 { max-width: 18ch; color: var(--editorial-inverse); font-size: clamp(2.125rem, 4vw, 3.5rem); line-height: 1.12; }
 .case-next .editorial-link { color: var(--editorial-inverse); margin-top: 28px; }
 
+@media (min-width: 1024px) {
+  .case-metrics--three .case-metric:not(:first-child) { grid-column: span 2; }
+}
+
 @media (max-width: 1023px) {
   .case-hero-split, .case-snapshot-layout, .case-methodology-layout { grid-template-columns: 1fr; gap: 48px; }
   .case-proof-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
