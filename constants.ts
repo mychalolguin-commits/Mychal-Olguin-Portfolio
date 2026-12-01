@@ -335,9 +335,9 @@ export const WORK_PRESENTATIONS = [
     client: 'Borders Apartments',
     contribution: 'Filmed and edited an installation timelapse, a teaser, and seasonal content for the property’s social channels.',
     evidence: 'Installation reel: 1,783 views · Instagram screenshot',
-    image: '/captures/borders-fitness-reel-views.png',
-    alt: 'Screenshots of the published Borders Apartments fitness-center reels and their view counts',
-    kind: 'reels',
+    image: '/captures/borders-fitness-launch-cover.webp',
+    alt: 'The finished Borders Apartments fitness center from the property gallery, with an inset from the equipment installation Reel',
+    kind: 'social',
   },
   {
     slug: 'cornerstone-apartment-websites',

@@ -81,10 +81,11 @@ type CardProps = {
   category: string;
   title: string;
   artwork: ReactNode;
+  fillArtwork?: boolean;
   children: ReactNode;
 };
 
-export function Card({ category, title, artwork, children }: CardProps) {
+export function Card({ category, title, artwork, fillArtwork = false, children }: CardProps) {
   const preview = useRef<HTMLDialogElement>(null);
   const titleId = useId();
 
@@ -99,7 +100,9 @@ export function Card({ category, title, artwork, children }: CardProps) {
         <p className="editorial-eyebrow">{category}</p>
         <h3 className="mt-2">{title}</h3>
       </div>
-      <div className="project-carousel-artwork min-h-0 flex-1 overflow-hidden">{artwork}</div>
+      <div className={`project-carousel-artwork min-h-0 flex-1 overflow-hidden${fillArtwork ? ' project-carousel-artwork--cover' : ''}`}>
+        {artwork}
+      </div>
       <button
         type="button"
         aria-label={`Preview ${title}`}

@@ -93,6 +93,7 @@ html { scroll-padding-top: 104px; }
 .editorial-home .project-carousel-card h3 { font-size: clamp(1.25rem, 2.3vw, 2rem); }
 .project-carousel-artwork { background: var(--editorial-dark); }
 .project-carousel-artwork img { height: 100%; object-fit: contain; }
+.project-carousel-artwork--cover img { object-fit: cover; }
 .project-carousel-trigger:focus-visible { outline-offset: -4px; }
 .project-carousel-plus,
 .project-carousel-arrow { background: var(--editorial-evidence); color: var(--editorial-evidence-ink); }
@@ -360,7 +361,6 @@ body:has(.project-preview[open]) { overflow: hidden; }
 .work-card-media img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .work-card-media--video { background: var(--editorial-dark); }
 .work-card-media--video img { object-fit: contain; }
-.work-card-media--reels img { object-fit: contain; }
 .work-card-media--website img { object-position: 50% 25%; }
 .work-card-media--social img { object-position: 50% 50%; }
 .work-card-media:hover { opacity: .94; }
