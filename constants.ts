@@ -357,7 +357,9 @@ export const WORK_PRESENTATIONS = [
     client: 'Towne Oaks',
     contribution: 'Ran a traffic campaign to available floorplans and connected ad links to GA4 reporting.',
     evidence: '2,475 landing page views · $0.52 per view · Meta Ads Manager',
-    kind: 'metric',
+    image: '/captures/towne-oaks-floorplans-cover.webp',
+    alt: 'Towne Oaks gallery photo of an apartment interior beside the two-bedroom, two-bath Red Oak floorplan from the property website',
+    kind: 'floorplan',
   },
   {
     slug: 'ire-junk-removal-website',

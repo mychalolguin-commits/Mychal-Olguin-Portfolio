@@ -93,12 +93,6 @@ html { scroll-padding-top: 104px; }
 .editorial-home .project-carousel-card h3 { font-size: clamp(1.25rem, 2.3vw, 2rem); }
 .project-carousel-artwork { background: var(--editorial-dark); }
 .project-carousel-artwork img { height: 100%; object-fit: contain; }
-.project-carousel-artwork:has(.work-card-metric),
-.project-preview-artwork:has(.work-card-metric) { background: var(--editorial-evidence); }
-.project-carousel .work-card-metric { padding: clamp(16px, 2.3vw, 30px); }
-.project-carousel .work-card-metric strong { font-size: clamp(3rem, 6.2vw, 5.75rem); }
-.project-carousel .work-card-metric > div span { font-size: clamp(.875rem, 1.8vw, 1.125rem); }
-.project-carousel .work-card-metric > span:last-child { padding-right: 42px; }
 .project-carousel-trigger:focus-visible { outline-offset: -4px; }
 .project-carousel-plus,
 .project-carousel-arrow { background: var(--editorial-evidence); color: var(--editorial-evidence-ink); }
@@ -115,7 +109,6 @@ html { scroll-padding-top: 104px; }
 .project-preview-panel :focus-visible { outline-color: var(--brand); }
 .project-preview-close { background: var(--surface-sunken); }
 .project-preview-close:hover { background: var(--color-bg-elevated); }
-.project-preview-artwork .work-card-metric { min-height: 200px; gap: 16px; }
 body:has(.project-preview[open]) { overflow: hidden; }
 @keyframes project-preview-in {
   from { opacity: 0; transform: translateY(12px); }
@@ -371,11 +364,6 @@ body:has(.project-preview[open]) { overflow: hidden; }
 .work-card-media--website img { object-position: 50% 25%; }
 .work-card-media--social img { object-position: 50% 50%; }
 .work-card-media:hover { opacity: .94; }
-.work-card-metric { height: 100%; padding: clamp(24px, 3vw, 36px); display: flex; flex-direction: column; justify-content: space-between; color: var(--editorial-evidence-ink); }
-.work-card-metric > span { font-size: .875rem; color: var(--editorial-evidence-muted); }
-.work-card-metric > div { display: flex; flex-direction: column; }
-.work-card-metric strong { font-size: clamp(4rem, 8vw, 7rem); font-weight: 500; line-height: 1; letter-spacing: -.065em; }
-.work-card-metric > div span { margin-top: 4px; font-size: 1.125rem; }
 .work-card-copy { display: flex; flex: 1; flex-direction: column; align-items: flex-start; padding-top: 24px; }
 .work-card-copy h2, .work-card-copy h3 { margin-top: 0; font-size: clamp(1.5rem, 2.3vw, 2rem); line-height: 1.2; }
 .work-card-copy h2 a:hover, .work-card-copy h3 a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 6px; }
@@ -459,7 +447,6 @@ body:has(.project-preview[open]) { overflow: hidden; }
   .work-collection, .contact-content { padding-bottom: 80px; }
   .work-grid { grid-template-columns: 1fr; gap: 56px; }
   .work-card-media { aspect-ratio: 1.45; }
-  .work-card-metric strong { font-size: clamp(4rem, 16vw, 6rem); }
   .work-creative-grid { margin-top: 40px; }
   .about-portrait img, .contact-composer { border-radius: 24px; }
   .about-learning-grid, .about-proof-grid, .credential-list > div { grid-template-columns: 1fr; }
