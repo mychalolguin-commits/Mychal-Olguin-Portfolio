@@ -376,7 +376,9 @@ export const WORK_PRESENTATIONS = [
     title: 'Car-culture videos for Instagram',
     client: '392chulo',
     contribution: 'Developed, filmed, edited, and published organic Reels about Dodge Charger Scatpack ownership.',
-    evidence: '3.14M replays across 11 analyzed Reels · Instagram insights, Nov 30, 2026',
+    evidence: '3.88M initial plays and 3.14M replays across 11 Reels · Instagram insights, Nov 30, 2026',
+    image: '/captures/392chulo-reels-cover.webp',
+    alt: 'Three 392chulo Reel covers showing the Dodge Charger Scatpack from the rear, head-on, and at a gas station at night',
     kind: 'social',
   },
 ] as const;
