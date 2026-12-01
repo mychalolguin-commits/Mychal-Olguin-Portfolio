@@ -2,7 +2,6 @@ import React from 'react';
 import ActivityCard from '../components/ActivityCard';
 import { ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { WorkCardMetric } from '../components/WorkCard';
 import { WORK_PRESENTATIONS } from '../constants';
 import { CONTAINER, BTN_PRIMARY, BTN_ON_BRAND } from '../components/layout';
 import { useSEO } from '../hooks/useSEO';
@@ -61,9 +60,7 @@ const Home: React.FC = () => {
             key={item.slug}
             category={item.category}
             title={item.title}
-            artwork={'image' in item
-              ? <BlurImage src={item.image} alt={item.alt} />
-              : <WorkCardMetric item={item} />}
+            artwork={<BlurImage src={item.image} alt={item.alt} />}
           >
             <p className="editorial-body mt-5">{item.contribution}</p>
             <p className="editorial-note mt-3">{item.evidence}</p>
