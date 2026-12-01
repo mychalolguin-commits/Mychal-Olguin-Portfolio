@@ -324,8 +324,8 @@ export const WORK_PRESENTATIONS = [
     client: 'Escapades Coaching',
     contribution: 'Edited ten short concepts in both English and Spanish, planned the rollout, and built a path from the videos to a coaching call.',
     evidence: 'YouTube talk live · Website live · Shorts finished, unpublished',
-    image: '/captures/escapades/self-care-thumbnail.webp',
-    alt: 'Escapades Coaching self-care video thumbnail reading Time to Reset?',
+    image: '/captures/escapades/bilingual-coaching-cover.webp',
+    alt: 'Loreinna Hernandez in a Spanish-captioned coaching short beside the Escapades Coaching homepage and its free-call booking button',
     kind: 'video',
   },
   {
