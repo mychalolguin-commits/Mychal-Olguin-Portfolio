@@ -61,7 +61,7 @@ const Home: React.FC = () => {
             category={item.category}
             title={item.title}
             artwork={<BlurImage src={item.image} alt={item.alt} />}
-            fillArtwork={item.kind === 'social'}
+            fillArtwork={item.kind === 'video' || item.kind === 'social'}
           >
             <p className="editorial-body mt-5">{item.contribution}</p>
             <p className="editorial-note mt-3">{item.evidence}</p>
