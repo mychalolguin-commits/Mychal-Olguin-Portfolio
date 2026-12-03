@@ -346,8 +346,8 @@ export const WORK_PRESENTATIONS = [
     client: 'Cornerstone Capital',
     contribution: 'Rebuilt property sites around renter questions, floorplan details, and clearer paths to schedule a tour.',
     evidence: 'Four sites rebuilt · Two property-owned pages later cited by ChatGPT',
-    image: '/captures/borders-site.png',
-    alt: 'Borders Apartments website, one of four rebuilt property websites',
+    image: '/captures/cornerstone-apartment-websites-cover.webp',
+    alt: 'Homepage previews for Compass Bay, Borders, Los Cedros, and Verano Oaks',
     kind: 'website',
   },
   {
